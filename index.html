@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trivia Quiz App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>Trivia Quiz App</h1>
+      <p>50 multiple-choice questions powered by OpenTDB</p>
+    </header>
+
+    <section class="controls" id="start-screen">
+      <button id="start-btn">Start Quiz</button>
+    </section>
+
+    <section class="quiz hidden" id="quiz-screen">
+      <div class="quiz-top">
+        <p id="question-counter">Question 1 of 50</p>
+        <p id="score">Score: 0</p>
+      </div>
+
+      <div class="question-card">
+        <h2 id="question">Loading question...</h2>
+        <div id="answers" class="answers"></div>
+      </div>
+
+      <div class="actions">
+        <button id="next-btn" disabled>Next Question</button>
+      </div>
+    </section>
+
+    <section class="result hidden" id="result-screen">
+      <h2>Quiz Finished</h2>
+      <p id="final-score">You scored 0 out of 50</p>
+      <button id="restart-btn">Play Again</button>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
